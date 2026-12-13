@@ -162,6 +162,9 @@ export default function EnergyAnalysisPage() {
               <h3 className='faustina-title text-4xl lg:text-5xl font-normal'>
                 Client Reflections
               </h3>
+              <p className='text-lg md:text-xl font-extralight mt-4'>
+                Our Energy Analysis has helped these clients and this is what they have to say:
+              </p>
             </div>
             <div className='grid gap-6 md:grid-cols-3'>
               {reviews.map((review, index) => (
