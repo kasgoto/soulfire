@@ -15,7 +15,7 @@ const reviews = [
   {
     quote:
       "I left the session feeling lighter and more at ease. It gave me an opportunity to pause, reconnect with myself and recognize things I hadn't been paying attention to.",
-    name: "David",
+    name: "Mike",
     detail: "Energy Analysis session",
   },
   {
