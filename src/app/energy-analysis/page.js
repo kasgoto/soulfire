@@ -11,6 +11,27 @@ import {
   VENMO_HANDLE,
 } from "../paymentlinks"
 
+const reviews = [
+  {
+    quote:
+      "I left the session feeling lighter and more at ease. It gave me an opportunity to pause, reconnect with myself and recognize things I hadn't been paying attention to.",
+    name: "David",
+    detail: "Energy Analysis session",
+  },
+  {
+    quote:
+      "The experience felt thoughtful and deeply grounding. I appreciated having the space to reflect, relax, and gain a little more clarity about where I am.",
+    name: "Maria",
+    detail: "Energy Analysis session",
+  },
+  {
+    quote:
+      "A beautiful opportunity to slow down and be present. I felt comfortable, understood, and more aware of what I needed moving forward.",
+    name: "Josh",
+    detail: "Energy Analysis session",
+  },
+]
+
 // Reusable component for fade-in effect on scroll
 const FadeInSection = ({ children, className }) => {
   const [isVisible, setVisible] = useState(false)
@@ -135,7 +156,38 @@ export default function EnergyAnalysisPage() {
             </div>
           </FadeInSection>
 
-          {/* Pricing and CTA Section */}
+                              {/* Client Reviews Section */}
+          <FadeInSection className='mt-8'>
+            <div className='text-center mb-12'>
+              <h3 className='faustina-title text-4xl lg:text-5xl font-normal'>
+                Client Reflections
+              </h3>
+            </div>
+            <div className='grid gap-6 md:grid-cols-3'>
+              {reviews.map((review, index) => (
+                <figure
+                  key={index}
+                  className='flex flex-col h-full rounded-2xl border border-stone-200 bg-[#faf8f5] p-7 md:p-8 shadow-sm'
+                >
+                  <div
+                    className='text-amber-700 tracking-[0.2em] text-lg mb-5'
+                    aria-label='5 out of 5 stars'
+                  >
+                    ★★★★★
+                  </div>
+                  <blockquote className='text-lg leading-relaxed font-extralight text-stone-800 flex-1'>
+                    “{review.quote}”
+                  </blockquote>
+                  <figcaption className='mt-7 pt-5 border-t border-stone-200'>
+                    <p className='font-medium text-sm'>{review.name}</p>
+                    <p className='text-sm text-stone-500 mt-1'>{review.detail}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </FadeInSection>
+
+{/* Pricing and CTA Section */}
           <FadeInSection className='mt-16 text-center'>
             <h3 className='faustina-title text-4xl lg:text-5xl font-normal'>
               Price: <span className='text-gray-600'>$55</span>
